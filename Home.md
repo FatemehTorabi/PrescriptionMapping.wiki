@@ -14,16 +14,20 @@ What the document contains
 
 The BNF Snomed mapping document contains:
 
-•	Indication of presentation / pack level
-•	Indication of VMP/AMP/VMPP/AMPP level
-•	BNF Code
-•	BNF Description at presentation level
-•	Snomed code at VMP/AMP/VMPP/AMPP level
-•	dm+d description at presentation and pack level
-•	Strength
-•	Unit of Measure
-•	Pack
-•	Sub pack
+<ul>
+  
+<li>Indication of presentation / pack level</li>
+<li>Indication of VMP/AMP/VMPP/AMPP level</li>
+<li>BNF Code</li>
+<li>BNF Description at presentation level</li>
+<li>Snomed code at VMP/AMP/VMPP/AMPP level</li>
+<li>dm+d description at presentation and pack level</li>
+<li>Strength</li>
+<li>Unit of Measure</li>
+<li>Pack</li>
+<li>Sub pack</li>
+
+</ul>  
 
 The Presentation / Pack level column and VMP / VMPP / AMP / AMPP column indicates if the row of data relates to a virtual (“VMP”) or actual (“AMP”) product. 
 
